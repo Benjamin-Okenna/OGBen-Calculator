@@ -1,0 +1,103 @@
+*{
+  box-sizing: border-box;
+  padding: 0;
+  border: 0;
+}
+
+body{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: powderblue;
+}
+main{
+  display: grid;
+  grid-template-areas: 
+  'miBtn plusBtn multiBtn divBtn'
+  'oneBtn twoBtn threeBtn equalBtn'
+  'fourBtn fiveBtn sixBtn equalBtn'
+  'sevenBtn eightBtn nineBtn equalBtn'
+  'tenBtn elevenBtn twelveBtn equalBtn';
+  background: dodgerblue;
+  padding: 10px;
+  padding-top: 50px;
+  border-radius: 10px;
+  box-shadow: 0 0 5px 2px rgba(93, 108, 125, 0.5);
+  
+}
+
+button{
+  font-weight: 900;
+  font-size: 1em;
+  padding: 20px;
+  margin: 2px;
+  border-radius: 5px;
+}
+
+button:hover{
+  opacity: 0.5;
+}
+
+.item1{
+  grid-area: miBtn;
+}
+.item2{
+  grid-area: plusBtn;
+}
+.item3{
+  grid-area: multiBtn;
+}
+.item4{
+  grid-area: divBtn;
+}
+.item5{
+  grid-area: oneBtn;
+}
+.item6{
+   grid-area: twoBtn;
+}
+.item7{
+   grid-area: threeBtn;
+}
+.item8{
+   grid-area: equalBtn;
+}
+.item9{
+  grid-area: fourBtn;
+  
+}
+.item10{
+   grid-area: fiveBtn;
+}
+.item11{
+   grid-area: sixBtn;
+}
+.item12{
+   grid-area: sevenBtn;
+}
+.item13{
+   grid-area: eightBtn;
+}
+.item14{
+   grid-area: nineBtn;
+}
+.item15{
+   grid-area: tenBtn;
+}
+.item16{
+   grid-area: elevenBtn;
+}
+.item17{
+   grid-area: twelveBtn;
+}
+
+#display{
+  position: absolute;
+  margin-top: -40px;
+  width: 230px;
+  padding: 6px;
+  font-size: 1.5em;
+  text-align: right;
+  border-radius: 5px;
+}

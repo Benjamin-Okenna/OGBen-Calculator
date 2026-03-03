@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+<main>
+  <input type="text" id="display" readonly>
+  
+  <button class="item1 top">-</button>
+  <button class="item2 top">+</button>
+  <button class="item3 top">*</button>
+  <button class="item4 top">/</button>
+
+  
+
+  <button class="item5">1</button>
+  <button class="item6">2</button>
+  <button class="item7">3</button>
+  <button class="item8">=</button>
+
+
+
+  <button class="item9">4</button>
+  <button class="item10">5</button>
+  <button class="item11">6</button>
+ 
+
+
+
+  <button class="item12">7</button>
+  <button class="item13">8</button>
+  <button class="item14">9</button>
+
+
+
+  <button class="item15">AC</button>
+  <button class="item16">0</button>
+  <button class="item17">.</button>
+ 
+
+</main>
+
+<script>
+  const display = document.getElementById("display");
+  const buttons = document.querySelectorAll("button");
+
+  let currentInput = "";
+
+  buttons.forEach(function(button) {
+    button.addEventListener("click", function() {
+
+      const value = button.textContent;
+
+      if (value === "AC") {
+        currentInput = "";
+        display.value = "";
+      }
+
+      else if (value === "=") {
+        try {
+          currentInput = eval(currentInput);
+          display.value = currentInput;
+        } catch {
+          display.value = "Error";
+          currentInput = "";
+        }
+      }
+
+      else {
+        currentInput += value;
+        display.value = currentInput;
+      }
+
+    });
+  });
+</script>
+
+</body>
+</html>
